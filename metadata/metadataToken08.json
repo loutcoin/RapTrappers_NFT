@@ -1,0 +1,23 @@
+{
+    "name": "YUNG GAS STATION HIGH-INCOME RAINBOW-WIZARD FEDERAL-AGENT",
+    "description": "Whimsical Yung Gas Station of high-income and federal-agent-style",
+    "image": "ipfs://bafkreiadnkevr3bgxh26bmtsw22dv6xww7tioksma5gx7gfbo4cpod5tpq",
+    "attributes": [
+        {
+            "trait_type": "INCOME",
+            "value": "HIGH"
+        },
+        {
+            "trait_type": "STYLE",
+            "value": "FEDERAL-AGENT"
+        },
+        {
+            "trait_type": "TYPE",
+            "value": "WHIMSICAL"
+        },
+        {
+            "trait_type": "UTILITY",
+            "value": "TACTICAL || DEBUFF && AURA DMG"
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "YUNG GAS STATION LOW-INCOME WIZARD-NIGHT CLASSIC",
+  "description": "Elemental Yung Gas Station of low-income and classic-style",
+  "image": "ipfs://bafkreiho5zyqiqivnnxqp2pp3uf3ydo3vdtypwy53w2qop6kadamj4w74y",
+  "attributes": [
+    {
+      "trait_type": "INCOME",
+      "value": "LOW"
+    },
+    {
+      "trait_type": "STYLE",
+      "value": "CLASSIC"
+    },
+    {
+      "trait_type": "TYPE",
+      "value": "ELEMENTAL"
+    },
+    {
+      "trait_type": "UTILITY",
+      "value": "AURA DMG && AURA DOT"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+    "name": "YUNG GAS STATION HIGH-INCOME GLOOM-WIZARD CLASSIC",
+    "description": "Gloom Yung Gas Station of high-income and classic-style",
+    "image": "ipfs://bafkreieuvf4o4wgaeebfzgtalvz5rru4sdqcm6kawo353o536vhccxgmme",
+    "attributes": [
+        {
+            "trait_type": "INCOME",
+            "value": "HIGH"
+        },
+        {
+            "trait_type": "STYLE",
+            "value": "CLASSIC"
+        },
+        {
+            "trait_type": "TYPE",
+            "value": "GLOOM"
+        },
+        {
+            "trait_type": "UTILITY",
+            "value": "AURA DMG && AURA STEAL [HIGH-LV CLOUT DEMON]"
+        }
+    ]
+}

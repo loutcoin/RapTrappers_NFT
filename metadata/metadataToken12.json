@@ -1,0 +1,23 @@
+{
+    "name": "YUNG GAS STATION HIGH-INCOME GLOOM-WIZARD FEDERAL-AGENT",
+    "description": "Gloom Yung Gas Station of high-income and federal-agent-style",
+    "image": "ipfs://bafkreicvtnza3eisnndnjefizmtan2qz7j2ff6laguthql5iiysafhycqe",
+    "attributes": [
+        {
+            "trait_type": "INCOME",
+            "value": "HIGH"
+        },
+        {
+            "trait_type": "STYLE",
+            "value": "FEDERAL-AGENT"
+        },
+        {
+            "trait_type": "TYPE",
+            "value": "GLOOM"
+        },
+        {
+            "trait_type": "UTILITY",
+            "value": "BUFF [AURA DMG ABSORB]"
+        }
+    ]
+}

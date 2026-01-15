@@ -1,0 +1,23 @@
+{
+    "name": "YUNG GAS STATION HIGH-INCOME WIZARD-NIGHT CLASSIC",
+    "description": "Elemental Yung Gas Station of high-income and classic-style",
+    "image": "ipfs://bafkreibr7tgzobzjqgflyn646fp3f36bh6p2wwpkibf6bcksjkt5m4dwtm",
+    "attributes": [
+        {
+            "trait_type": "INCOME",
+            "value": "HIGH"
+        },
+        {
+            "trait_type": "STYLE",
+            "value": "CLASSIC"
+        },
+        {
+            "trait_type": "TYPE",
+            "value": "ELEMENTAL"
+        },
+        {
+            "trait_type": "UTILITY",
+            "value": "AURA DMG && DOT"
+        }
+    ]
+}

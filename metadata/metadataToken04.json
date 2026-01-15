@@ -1,0 +1,23 @@
+{
+    "name": "YUNG GAS STATION HIGH-INCOME WIZARD-NIGHT FEDERAL-AGENT",
+    "description": "Elemental Yung Gas Station of high-income and federal-agent-style",
+    "image": "ipfs://bafkreialsei65k5qt4janu4m2rtlmwlpugfscpdzjd4c4llidvmiyhhjua",
+    "attributes": [
+        {
+            "trait_type": "INCOME",
+            "value": "HIGH"
+        },
+        {
+            "trait_type": "STYLE",
+            "value": "FEDERAL-AGENT"
+        },
+        {
+            "trait_type": "TYPE",
+            "value": "ELEMENTAL"
+        },
+        {
+            "trait_type": "UTILITY",
+            "value": "BUFF || DEBUFF"
+        }
+    ]
+}

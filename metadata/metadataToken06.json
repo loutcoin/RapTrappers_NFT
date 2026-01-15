@@ -1,0 +1,23 @@
+{
+    "name": "YUNG GAS STATION HIGH-INCOME RAINBOW-WIZARD CLASSIC",
+    "description": "Whimsical Yung Gas Station of high-income and classic-style",
+    "image": "ipfs://bafybeibv2rbhb7x5qhwozhm4ect3ktmmwi4bbeo7uqrblafkbb75yvmdeq",
+    "attributes": [
+        {
+            "trait_type": "INCOME",
+            "value": "HIGH"
+        },
+        {
+            "trait_type": "STYLE",
+            "value": "CLASSIC"
+        },
+        {
+            "trait_type": "TYPE",
+            "value": "WHIMSICAL"
+        },
+        {
+            "trait_type": "UTILITY",
+            "value": "AURA DMG && DEBUFF"
+        }
+    ]
+}

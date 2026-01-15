@@ -1,0 +1,23 @@
+{
+    "name": "YUNG GAS STATION LOW-INCOME GLOOM-WIZARD FEDERAL-AGENT",
+    "description": "Gloom Yung Gas Station of low-income and federal-agent-style",
+    "image": "ipfs://bafkreidohbbprzkntnfjqbpc56b4odjc6wpysixi7xi7t4py5wmyvs3j7y",
+    "attributes": [
+        {
+            "trait_type": "INCOME",
+            "value": "LOW"
+        },
+        {
+            "trait_type": "STYLE",
+            "value": "FEDERAL-AGENT"
+        },
+        {
+            "trait_type": "TYPE",
+            "value": "GLOOM"
+        },
+        {
+            "trait_type": "UTILITY",
+            "value": "TACTICAL || BUFF"
+        }
+    ]
+}
